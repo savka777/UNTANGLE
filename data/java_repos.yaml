@@ -1,0 +1,99 @@
+# UNTANGLE Demo Java Repositories
+# Curated from FreshBrew benchmark dataset for hackathon demos
+#
+# Selection criteria:
+# - Moderate size (< 50 Java files)
+# - Existing test suite with good coverage
+# - Maven-based builds
+# - Apache 2.0 license
+# - Visible code smells (for refactoring demos)
+
+repos:
+  # Tiny - perfect for quick demos and testing
+  - name: typeof
+    owner: nurkiewicz
+    commit: 2663851363d0bc887da4efe29b340dc1b9ae24ca
+    license: Apache-2.0
+    url: https://github.com/nurkiewicz/typeof
+    description: "Fluent type checking library - tiny, clean codebase"
+    metrics:
+      java_files: 11
+      lines_of_code: 295
+      modules: 1
+      tests_run: 23
+      tests_passed: 23
+    tags: ["tiny", "utility", "demo"]
+
+  # Small - good for single-session demos
+  - name: rxjava-file
+    owner: davidmoten
+    commit: 515b781521272e779e08988bb3006c6dc454ca39
+    license: Apache-2.0
+    url: https://github.com/davidmoten/rxjava-file
+    description: "RxJava file utilities - small reactive codebase"
+    metrics:
+      java_files: 3
+      lines_of_code: 902
+      modules: 1
+      tests_run: 10
+      tests_passed: 10
+    tags: ["small", "reactive", "utility"]
+
+  # Medium - good balance of complexity
+  - name: mongobee
+    owner: mongobee
+    commit: 4e1ec5e381121fc9e5ad54881c84029114bafa52
+    license: Apache-2.0
+    url: https://github.com/mongobee/mongobee
+    description: "MongoDB migration tool - shows legacy patterns"
+    metrics:
+      java_files: 16
+      lines_of_code: 1241
+      modules: 1
+      tests_run: 41
+      tests_passed: 40
+      tests_skipped: 1
+    tags: ["medium", "database", "migration"]
+
+  # Medium - DDD patterns
+  - name: aggregate-persistence
+    owner: meixuesong
+    commit: 692371a515f0a645a03af97f17575c542f3307b3
+    license: Apache-2.0
+    url: https://github.com/meixuesong/aggregate-persistence
+    description: "DDD aggregate persistence library"
+    metrics:
+      java_files: 16
+      lines_of_code: 1867
+      modules: 1
+      tests_run: 42
+      tests_passed: 42
+    tags: ["medium", "ddd", "persistence"]
+
+  # Medium-Large - more complex Maven plugin
+  - name: driver-binary-downloader-maven-plugin
+    owner: Ardesco
+    commit: 262d793db60cdc1b2a3ea064d0d9aee264fa2147
+    license: Apache-2.0
+    url: https://github.com/Ardesco/driver-binary-downloader-maven-plugin
+    description: "Selenium driver binary downloader Maven plugin"
+    metrics:
+      java_files: 22
+      lines_of_code: 1689
+      modules: 1
+      tests_run: 89
+      tests_passed: 87
+      tests_skipped: 2
+    tags: ["medium", "maven-plugin", "selenium"]
+
+# Dataset metadata
+metadata:
+  source: "FreshBrew benchmark (https://github.com/mrcabbage972/freshbrew)"
+  curated_for: "UNTANGLE hackathon demos"
+  created: "2026-01-31"
+  total_repos: 5
+  criteria:
+    - "< 50 Java files for manageable demo scope"
+    - "Existing test suite for validation"
+    - "Maven-based for consistent builds"
+    - "Apache 2.0 for open-source compatibility"
